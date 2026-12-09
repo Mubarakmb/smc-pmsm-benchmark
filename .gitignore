@@ -5,6 +5,9 @@ __pycache__/
 .pytest_cache/
 rerun/
 ctiming/ctrl_bench
+ctiming/ctrl_wcet
 ctiming/timing_output.txt
 figures/diag_*.png
 figures/demo_*.png
+.venv/
+venv/

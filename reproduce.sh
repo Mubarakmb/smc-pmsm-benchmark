@@ -18,6 +18,10 @@ outputs () {
   python -m smcbench.fo_memory_study
   python -m smcbench.subgroups
   python -m smcbench.foaw_study
+  python -m smcbench.budget_report
+  python -m smcbench.effect_sizes
+  python -m smcbench.disturbance_bound
+  python -m smcbench.weights_study report
 }
 
 case "$MODE" in
@@ -41,7 +45,14 @@ case "$MODE" in
     # 4) sampling-time / solver-step sensitivity and non-constant disturbances
     PROTOCOL=lyap python -m smcbench.sensitivity | tee "$SMCBENCH_ROOT/sens.txt"
     PROTOCOL=lyap python -m smcbench.disturb | tee "$SMCBENCH_ROOT/disturb.txt"
-    # 5) tables and figures (written to rerun/tables and rerun/figures)
+    # 5) third-revision studies (v1.2)
+    python -m smcbench.budget_study && TAG=_budget python -m smcbench.evaluate
+    python -m smcbench.seed_spread
+    python -m smcbench.weights_study
+    python -m smcbench.torque_peaks
+    python -m smcbench.stsmc_study
+    python -m smcbench.memory_study
+    # 6) tables and figures (written to rerun/tables and rerun/figures)
     outputs ;;
   *)
     echo "usage: $0 [check|outputs|full]"; exit 1 ;;

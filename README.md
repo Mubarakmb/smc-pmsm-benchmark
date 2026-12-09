@@ -18,6 +18,29 @@ and anyone can add a controller and compare it under exactly the same conditions
 
 ---
 
+## Version 1.2
+
+Version 1.2 accompanies the third revision of the paper. It adds the following analyses, without
+changing any result of v1.0 or v1.1:
+- `smcbench.budget_study`, `smcbench.budget_report`: re-tuning of every variant with an equal budget
+  per tuned parameter (960 evaluations per parameter; 3840 for CSMC and STSMC), and its comparison
+  with the main study (training cost, Monte Carlo ranks, Kendall tau);
+- `smcbench.seed_spread`: Monte Carlo cost of every seed of ISMC-BL, TSMC-BL and FOSMC-BL, from both
+  the main and the budget study;
+- `smcbench.weights_study`: re-tuning of ISMC-BL, TSMC-BL, FOSMC-BL and STSMC for tracking-, load- and
+  smoothness-dominated objective weightings;
+- `smcbench.effect_sizes`: paired effect sizes with bootstrap confidence intervals and Holm-corrected
+  Wilcoxon tests for the three leading variants;
+- `smcbench.disturbance_bound`: the lumped disturbance of the Monte Carlo runs relative to the design bound *D*;
+- `smcbench.torque_peaks`: peak electromagnetic torque in all scenarios, variations and Monte Carlo runs;
+- `smcbench.stsmc_study`: STSMC torque ripple and speed dip versus gain scale, load-rise time and sampling period;
+- `smcbench.memory_study`: FOSMC and FOSMC-BL performance versus memory length;
+- `ctiming/ctrl_wcet.c`: per-call execution-time distribution of the six laws.
+
+The weight-sensitivity analysis in `smcbench.analyse_eval` now uses all 171 weight triples of the
+0.05 grid (each weight at least 0.05). The earlier floating-point grid omitted five triples with
+w₃ = 0.05 and gave 166; all conclusions are unchanged.
+
 ## Version 1.1
 
 Version 1.1 accompanies the second revision of the paper. It adds, without changing any v1.0 result:
@@ -118,7 +141,7 @@ Other demos: `.venv\Scripts\activate` and then, for example,
 |---|---|---|
 | `./reproduce.sh check` | test suite: re-simulates the tuned controllers and requires the stored metrics to be reproduced (Section 14) | ~1 min |
 | `./reproduce.sh outputs` | regenerates all tables (`tables/`) and figures (`figures/`) from the shipped results | ~1 min |
-| `./reproduce.sh full` | re-runs everything from scratch into `rerun/` (tuning of both protocols, load-rise study, evaluation, sensitivity studies, tables and figures) | ~5 h (one tuning run of 1920 evaluations takes ~6 min on one core) |
+| `./reproduce.sh full` | re-runs everything from scratch into `rerun/` (tuning of both protocols, load-rise study, evaluation, sensitivity studies, third-revision studies, tables and figures) | ~5 h without the third-revision studies, ~16 h with them (one tuning run of 1920 evaluations takes ~6 min on one core) |
 
 Results are deterministic: the tuning seeds, the Monte Carlo draws and the measurement-noise
 sequences are all seeded, so a full re-run on the same software versions reproduces the shipped
@@ -133,7 +156,7 @@ Mapping from scripts to the paper:
 |---|---|---|
 | `smcbench.tune` | `results/tuning_results_*.json` | tuning protocol, tuned gains |
 | `smcbench.evaluate` | `results/eval_results_*.json` | test scenarios, parameter variations, Monte Carlo |
-| `smcbench.analyse_eval` | Friedman test, mean ranks, 166-weighting rank sensitivity (stdout) | Monte Carlo section |
+| `smcbench.analyse_eval` | Friedman test, mean ranks, 171-weighting rank sensitivity (stdout) | Monte Carlo section |
 | `smcbench.sensitivity` | `results/sensitivity_lyap.json` | solver-step convergence, sampling-time sensitivity |
 | `smcbench.disturb` | `results/disturb_lyap.json` | periodic torque ripple, Coulomb friction |
 | `smcbench.fo_memory_study` | `results/fo_memory_study.txt` | fractional-memory accuracy |
@@ -144,6 +167,18 @@ Mapping from scripts to the paper:
 | `ctiming/run_timing.sh` | execution time per control step | computational cost |
 | `smcbench.subgroups` (v1.1) | `tables/tab_subgroups.tex` | Monte Carlo ranking by operating condition |
 | `smcbench.foaw_study` (v1.1) | `results/eval_results_lyap_foaw.json` | dedicated anti-windup for the FOSMC memory |
+| `smcbench.budget_study`, `smcbench.budget_report` (v1.2) | `results/tuning_results_lyap_budget.json`, `results/eval_results_lyap_budget.json`* | Section 5.1, tuning budget |
+| `smcbench.seed_spread` (v1.2) | `results/eval_seeds_lyap.json` | Sections 5.1 and 5.4, equally good optima and switching margin |
+| `smcbench.disturbance_bound` (v1.2) | console | Sections 4.4 and 5.4, lumped disturbance relative to *D* |
+| `smcbench.effect_sizes` (v1.2) | console | Section 5.4, size of the differences |
+| `smcbench.weights_study` (v1.2) | `results/weights_study_lyap.json` | Section 5.4, re-tuning for other weightings |
+| `smcbench.torque_peaks` (v1.2) | `results/torque_peaks.json` | Sections 2.2 and 5.3, torque limits |
+| `smcbench.stsmc_study` (v1.2) | `results/stsmc_study.json` | Section 5.6, STSMC gains, ripple and regulation |
+| `smcbench.memory_study` (v1.2) | `results/memory_study.json` | Section 5.8, FOSMC memory length |
+| `ctiming/ctrl_wcet.c` (v1.2) | `ctiming/wcet_output.txt` | Section 6.4, execution time |
+
+\* `TAG=_budget python -m smcbench.evaluate` evaluates the re-tuned gains. The console output of every
+v1.2 analysis is stored in `results/logs/`. Section numbers refer to the third revision of the paper.
 
 ## 4. Repository layout
 
@@ -161,6 +196,10 @@ smcbench/            Python package
   fig_protocol.py    constrained vs unconstrained comparison
   figures.py, figures2.py, make_tables.py, graphical_abstract.py
   report_tuning.py   console summary of a tuning run (diagnostic)
+  subgroups.py, foaw_study.py                       (v1.1)
+  budget_study.py, budget_report.py, seed_spread.py,
+  weights_study.py, effect_sizes.py, disturbance_bound.py,
+  torque_peaks.py, stsmc_study.py, memory_study.py  (v1.2)
   demo.py            quick start
   paths.py           output folders (override with SMCBENCH_ROOT)
 ctiming/             C implementation of the six laws, timing benchmark, operation counts
@@ -331,6 +370,13 @@ that diverges returns 𝒥 = 1000.
 | `protocol_compare.{json,txt}` | constrained vs unconstrained summary (gains relative to bounds, ranks, paired ratios, Wilcoxon *p*) |
 | `fo_memory_study.txt` | GL operator error vs memory length |
 | `eval_results_lyap_foaw.json` (v1.1) | FOSMC and FOSMC-BL with the dedicated memory anti-windup (same structure as `eval_results_*`) |
+| `tuning_results_lyap_budget.json` (v1.2) | budget study: 33 runs as in `tuning_results_*`, plus `budget` (evaluations per run) |
+| `eval_results_lyap_budget.json` (v1.2) | evaluation of the budget-study gains (same structure as `eval_results_*`) |
+| `eval_seeds_lyap.json` (v1.2) | Monte Carlo objective of every seed of ISMC-BL, TSMC-BL, FOSMC-BL: `study`, `name`, `seed`, `J` (200 values) |
+| `weights_study_lyap.json` (v1.2) | `tune`: re-tuning runs with `weighting`; `mc`: Monte Carlo objective of the re-tuned and main-study gains under each weighting |
+| `torque_peaks.json` (v1.2) | per variant and case: peak \|*T_e*\|, peak \|*i_q*\|, time above 35 N·m |
+| `stsmc_study.json` (v1.2) | STSMC gain scale, load-rise time, sampling period: ripple, speed dip, load IAE, 𝒥 |
+| `memory_study.json` (v1.2) | FOSMC and FOSMC-BL for *L_m* = 300–6000: nominal metrics and Monte Carlo objective |
 | `logs/` | console output of the tuning runs and analyses |
 
 ## 11. Main results
@@ -351,8 +397,12 @@ Constrained protocol, 200-run Monte Carlo (Friedman χ² = 1555, *p* < 10⁻³�
 | ISMC     | 8.80 | 17.5 |
 | CSMC     | 10.02 | 14.3 |
 
-- ISMC-BL ranks first under all 166 tested weightings of the objective, under both tuning
-  protocols.
+- ISMC-BL ranks first under all 171 tested weightings of the objective, under both tuning
+  protocols. Re-tuned for strongly different weightings, it ranks first in two of three cases and is
+  practically tied with TSMC-BL in the third (v1.2).
+- Among gains that tune equally well, a larger switching margin is more robust: the lumped disturbance
+  exceeds *D* in 133 of the 200 Monte Carlo runs (all runs with inertia at least twice nominal), and
+  the retained ISMC-BL gains (*k* = 1.10 *D*) are the smallest of its seeds (v1.2).
 - With the reaching condition enforced, the discontinuous variants chatter with torque ripple of
   two to three times the rated torque at 100 µs.
 - Without it, the optimiser lowers the switching gain below *D* in ten of eleven variants. The
@@ -398,6 +448,11 @@ pseudo-random inputs:
 reported in the paper (gcc 13.3 -O2, Intel Xeon @ 2.8 GHz; medians of 3 runs: CSMC 6.2 ns,
 ISMC 7.5 ns, TSMC 32.5 ns, ASMC 16.2 ns, FOSMC 3.0 µs, STSMC 7.2 ns). The timings are relative
 general-purpose-processor figures; embedded execution times must be measured on the target processor.
+
+`ctiming/ctrl_wcet.c` (v1.2) times every call individually and reports the median, the 99.9th and
+99.99th percentiles and the maximum (`gcc -O2 -std=c11 ctiming/ctrl_wcet.c -lm -o ctrl_wcet && ./ctrl_wcet 1000000`).
+On a general-purpose operating system, the maximum is set by interrupts and preemption, not by the
+control law; every law executes a fixed number of operations per sample.
 
 ## 14. Tests
 

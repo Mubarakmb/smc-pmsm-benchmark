@@ -46,6 +46,10 @@ if "%MODE%"=="outputs" (
     set PROTOCOL=lyap
     python -m smcbench.subgroups
     python -m smcbench.foaw_study
+    python -m smcbench.budget_report
+    python -m smcbench.effect_sizes
+    python -m smcbench.disturbance_bound
+    python -m smcbench.weights_study report
     goto :eof
 )
 echo Unknown option "%MODE%". Use: setup, check, demo or outputs.
