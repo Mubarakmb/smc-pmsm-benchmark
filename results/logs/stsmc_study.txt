@@ -1,0 +1,54 @@
+s=0.03 k2/C= 0.03 tr= 5ms Ts= 50us: ripple  0.036  dip 70.35  IAE_load 5.2246  J 11.395
+s=0.03 k2/C= 0.03 tr= 5ms Ts=100us: ripple  0.059  dip 71.33  IAE_load 5.3358  J 11.473
+s=0.03 k2/C= 0.03 tr= 5ms Ts=200us: ripple  0.282  dip 71.85  IAE_load 5.3933  J 11.567
+s=0.03 k2/C= 0.03 tr=20ms Ts= 50us: ripple  0.036  dip 59.80  IAE_load 4.1257  J 9.063
+s=0.03 k2/C= 0.03 tr=20ms Ts=100us: ripple  0.059  dip 60.18  IAE_load 4.1671  J 8.993
+s=0.03 k2/C= 0.03 tr=20ms Ts=200us: ripple  0.278  dip 60.39  IAE_load 4.1881  J 9.009
+s=0.03 k2/C= 0.03 tr=50ms Ts= 50us: ripple  0.036  dip 38.27  IAE_load 2.2272  J 5.034
+s=0.03 k2/C= 0.03 tr=50ms Ts=100us: ripple  0.059  dip 38.35  IAE_load 2.2366  J 4.896
+s=0.03 k2/C= 0.03 tr=50ms Ts=200us: ripple  0.273  dip 38.51  IAE_load 2.2516  J 4.899
+s=0.10 k2/C= 0.11 tr= 5ms Ts= 50us: ripple  0.063  dip 19.63  IAE_load 0.4221  J 1.417
+s=0.10 k2/C= 0.11 tr= 5ms Ts=100us: ripple  0.518  dip 20.46  IAE_load 0.4589  J 1.107
+s=0.10 k2/C= 0.11 tr= 5ms Ts=200us: ripple  0.883  dip 19.75  IAE_load 0.4491  J 1.112
+s=0.10 k2/C= 0.11 tr=20ms Ts= 50us: ripple  0.063  dip  8.79  IAE_load 0.1444  J 0.828
+s=0.10 k2/C= 0.11 tr=20ms Ts=100us: ripple  0.516  dip  9.69  IAE_load 0.1766  J 0.508
+s=0.10 k2/C= 0.11 tr=20ms Ts=200us: ripple  0.881  dip 10.33  IAE_load 0.2067  J 0.597
+s=0.10 k2/C= 0.11 tr=50ms Ts= 50us: ripple  0.063  dip  0.06  IAE_load 0.0033  J 0.529
+s=0.10 k2/C= 0.11 tr=50ms Ts=100us: ripple  0.523  dip  0.12  IAE_load 0.0140  J 0.165
+s=0.10 k2/C= 0.11 tr=50ms Ts=200us: ripple  0.880  dip  0.26  IAE_load 0.0287  J 0.220
+s=0.25 k2/C= 0.26 tr= 5ms Ts= 50us: ripple  0.899  dip  6.80  IAE_load 0.0716  J 0.468
+s=0.25 k2/C= 0.26 tr= 5ms Ts=100us: ripple  1.235  dip  7.18  IAE_load 0.0903  J 0.371
+s=0.25 k2/C= 0.26 tr= 5ms Ts=200us: ripple  2.169  dip  6.46  IAE_load 0.1207  J 0.522
+s=0.25 k2/C= 0.26 tr=20ms Ts= 50us: ripple  0.848  dip  0.13  IAE_load 0.0165  J 0.354
+s=0.25 k2/C= 0.26 tr=20ms Ts=100us: ripple  1.228  dip  0.29  IAE_load 0.0320  J 0.247
+s=0.25 k2/C= 0.26 tr=20ms Ts=200us: ripple  2.174  dip  0.56  IAE_load 0.0715  J 0.418
+s=0.25 k2/C= 0.26 tr=50ms Ts= 50us: ripple  0.902  dip  0.11  IAE_load 0.0171  J 0.355
+s=0.25 k2/C= 0.26 tr=50ms Ts=100us: ripple  1.236  dip  0.28  IAE_load 0.0329  J 0.249
+s=0.25 k2/C= 0.26 tr=50ms Ts=200us: ripple  2.159  dip  0.55  IAE_load 0.0722  J 0.419
+s=0.50 k2/C= 0.53 tr= 5ms Ts= 50us: ripple  1.771  dip  1.99  IAE_load 0.0440  J 0.448
+s=0.50 k2/C= 0.53 tr= 5ms Ts=100us: ripple  2.467  dip  3.11  IAE_load 0.0775  J 0.445
+s=0.50 k2/C= 0.53 tr= 5ms Ts=200us: ripple  4.279  dip  4.37  IAE_load 0.1611  J 0.798
+s=0.50 k2/C= 0.53 tr=20ms Ts= 50us: ripple  1.775  dip  0.28  IAE_load 0.0375  J 0.442
+s=0.50 k2/C= 0.53 tr=20ms Ts=100us: ripple  2.458  dip  0.53  IAE_load 0.0659  J 0.420
+s=0.50 k2/C= 0.53 tr=20ms Ts=200us: ripple  4.288  dip  1.08  IAE_load 0.1432  J 0.761
+s=0.50 k2/C= 0.53 tr=50ms Ts= 50us: ripple  1.761  dip  0.25  IAE_load 0.0373  J 0.429
+s=0.50 k2/C= 0.53 tr=50ms Ts=100us: ripple  2.487  dip  0.47  IAE_load 0.0653  J 0.419
+s=0.50 k2/C= 0.53 tr=50ms Ts=200us: ripple  4.300  dip  1.06  IAE_load 0.1438  J 0.762
+s=1.00 k2/C= 1.05 tr= 5ms Ts= 50us: ripple  3.496  dip  0.67  IAE_load 0.0753  J 0.695
+s=1.00 k2/C= 1.05 tr= 5ms Ts=100us: ripple  4.898  dip  0.83  IAE_load 0.1293  J 0.791
+s=1.00 k2/C= 1.05 tr= 5ms Ts=200us: ripple  8.545  dip  2.69  IAE_load 0.2887  J 1.487
+s=1.00 k2/C= 1.05 tr=20ms Ts= 50us: ripple  3.558  dip  0.52  IAE_load 0.0756  J 0.694
+s=1.00 k2/C= 1.05 tr=20ms Ts=100us: ripple  4.896  dip  0.92  IAE_load 0.1300  J 0.794
+s=1.00 k2/C= 1.05 tr=20ms Ts=200us: ripple  8.547  dip  1.96  IAE_load 0.2858  J 1.481
+s=1.00 k2/C= 1.05 tr=50ms Ts= 50us: ripple  3.488  dip  0.47  IAE_load 0.0755  J 0.682
+s=1.00 k2/C= 1.05 tr=50ms Ts=100us: ripple  4.884  dip  0.85  IAE_load 0.1301  J 0.793
+s=1.00 k2/C= 1.05 tr=50ms Ts=200us: ripple  8.552  dip  1.93  IAE_load 0.2862  J 1.483
+s=2.00 k2/C= 2.10 tr= 5ms Ts= 50us: ripple  7.011  dip  1.10  IAE_load 0.1535  J 1.166
+s=2.00 k2/C= 2.10 tr= 5ms Ts=100us: ripple  9.725  dip  2.12  IAE_load 0.2629  J 1.568
+s=2.00 k2/C= 2.10 tr= 5ms Ts=200us: ripple 16.367  dip  4.47  IAE_load 0.5380  J 2.805
+s=2.00 k2/C= 2.10 tr=20ms Ts= 50us: ripple  7.022  dip  0.92  IAE_load 0.1531  J 1.160
+s=2.00 k2/C= 2.10 tr=20ms Ts=100us: ripple  9.722  dip  1.53  IAE_load 0.2631  J 1.570
+s=2.00 k2/C= 2.10 tr=20ms Ts=200us: ripple 16.420  dip  3.45  IAE_load 0.5369  J 2.806
+s=2.00 k2/C= 2.10 tr=50ms Ts= 50us: ripple  7.022  dip  0.88  IAE_load 0.1537  J 1.165
+s=2.00 k2/C= 2.10 tr=50ms Ts=100us: ripple  9.690  dip  1.55  IAE_load 0.2620  J 1.569
+s=2.00 k2/C= 2.10 tr=50ms Ts=200us: ripple 16.368  dip  3.31  IAE_load 0.5375  J 2.801

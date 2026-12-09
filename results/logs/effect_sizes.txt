@@ -1,0 +1,6 @@
+ISMC-BL vs TSMC-BL     Holm p=3.3e-21  rank-biserial=+0.78  first better in 86 % [80, 90]  median J ratio 0.962 [0.955, 0.968]
+                       speed dip 1.286 vs 1.377 rad/s, median paired diff -0.077 [-0.094, -0.064];  torque ripple 0.162 vs 0.176 N m, diff -0.007 [-0.010, -0.004]
+ISMC-BL vs FOSMC-BL    Holm p=6.8e-10  rank-biserial=+0.51  first better in 68 % [62, 75]  median J ratio 0.733 [0.698, 0.805]
+                       speed dip 1.286 vs 1.044 rad/s, median paired diff +0.240 [+0.206, +0.277];  torque ripple 0.162 vs 0.262 N m, diff -0.106 [-0.121, -0.096]
+TSMC-BL vs FOSMC-BL    Holm p=9.8e-03  rank-biserial=+0.21  first better in 67 % [60, 74]  median J ratio 0.744 [0.713, 0.805]
+                       speed dip 1.377 vs 1.044 rad/s, median paired diff +0.331 [+0.266, +0.373];  torque ripple 0.176 vs 0.262 N m, diff -0.095 [-0.103, -0.083]

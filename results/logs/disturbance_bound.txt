@@ -1,0 +1,4 @@
+all           runs 200: |d| > D in 133, max 2.39 D, median of max 1.27 D
+J < 1x        runs  50: |d| > D in  14, max 1.61 D, median of max 0.66 D
+1x <= J < 2x  runs  66: |d| > D in  35, max 1.70 D, median of max 1.02 D
+J >= 2x       runs  84: |d| > D in  84, max 2.39 D, median of max 1.71 D

@@ -1,0 +1,13 @@
+CSMC      E5: peak T_e 36.0 N m, peak i_q 35.2 A, 3.1 ms above 35.0 N m; all other cases: peak T_e 23.19 N m
+ISMC      E5: peak T_e 36.0 N m, peak i_q 35.2 A, 3.1 ms above 35.0 N m; all other cases: peak T_e 27.83 N m
+TSMC      E5: peak T_e 36.0 N m, peak i_q 35.2 A, 3.1 ms above 35.0 N m; all other cases: peak T_e 25.93 N m
+ASMC      E5: peak T_e 36.0 N m, peak i_q 35.2 A, 3.1 ms above 35.0 N m; all other cases: peak T_e 23.68 N m
+FOSMC     E5: peak T_e 41.8 N m, peak i_q 40.8 A, 4.4 ms above 35.0 N m; all other cases: peak T_e 24.95 N m
+STSMC     E5: peak T_e 34.6 N m, peak i_q 33.8 A, 0.0 ms above 35.0 N m; all other cases: peak T_e 31.78 N m
+CSMC-BL   E5: peak T_e 36.0 N m, peak i_q 35.2 A, 3.1 ms above 35.0 N m; all other cases: peak T_e 26.61 N m
+ISMC-BL   E5: peak T_e 36.0 N m, peak i_q 35.2 A, 3.1 ms above 35.0 N m; all other cases: peak T_e 23.63 N m
+TSMC-BL   E5: peak T_e 36.0 N m, peak i_q 35.2 A, 3.1 ms above 35.0 N m; all other cases: peak T_e 23.63 N m
+ASMC-BL   E5: peak T_e 36.0 N m, peak i_q 35.2 A, 3.1 ms above 35.0 N m; all other cases: peak T_e 31.83 N m
+FOSMC-BL  E5: peak T_e 46.6 N m, peak i_q 45.6 A, 4.6 ms above 35.0 N m; all other cases: peak T_e 24.17 N m
+FO_AW FOSMC     E5: peak T_e 36.0 N m, peak i_q 35.2 A, 3.1 ms above 35.0 N m
+FO_AW FOSMC-BL  E5: peak T_e 36.0 N m, peak i_q 35.2 A, 3.1 ms above 35.0 N m

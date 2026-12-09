@@ -1,0 +1,10 @@
+FOSMC     Lm=  300: nominal J 1.0216 IAE_load 0.1017 dip 3.102 ess 0.3907 ripple 15.282; MC median J 1.995
+FOSMC     Lm= 1000: nominal J 1.1217 IAE_load 0.1016 dip 4.685 ess 0.3755 ripple 16.096; MC median J 1.979
+FOSMC     Lm= 2000: nominal J 0.9438 IAE_load 0.0778 dip 3.079 ess 0.2849 ripple 15.997; MC median J 1.988
+FOSMC     Lm= 4000: nominal J 1.0375 IAE_load 0.0865 dip 3.080 ess 0.2632 ripple 15.801; MC median J 2.011
+FOSMC-BL  Lm=  300: nominal J 0.2478 IAE_load 0.0749 dip 1.184 ess 0.2415 ripple 0.084; MC median J 0.553
+FOSMC     Lm= 6000: nominal J 1.0184 IAE_load 0.0918 dip 3.067 ess 0.3084 ripple 16.027; MC median J 1.983
+FOSMC-BL  Lm= 1000: nominal J 0.1895 IAE_load 0.0324 dip 1.197 ess 0.0748 ripple 0.101; MC median J 0.423
+FOSMC-BL  Lm= 2000: nominal J 0.1387 IAE_load 0.0225 dip 1.185 ess 0.0505 ripple 0.126; MC median J 0.356
+FOSMC-BL  Lm= 4000: nominal J 0.1398 IAE_load 0.0147 dip 1.183 ess 0.0098 ripple 0.093; MC median J 0.296
+FOSMC-BL  Lm= 6000: nominal J 0.1385 IAE_load 0.0141 dip 1.183 ess 0.0098 ripple 0.096; MC median J 0.263

@@ -57,15 +57,15 @@ STSMC           1.13 [0.848, 1.82]    0.0895 [0.078,0.112]      1.03 [0.653,  1.
 Friedman test over MC cost: chi2=1555.0, p=0.00e+00
 Mean rank (1 = best): ISMC-BL 1.49, TSMC-BL 2.29, FOSMC-BL 2.46, ASMC-BL 4.92, STSMC 5.34, ASMC 6.76, FOSMC 7.28, CSMC-BL 7.91, TSMC 8.72, ISMC 8.80, CSMC 10.02
 
-Weight sensitivity over 166 weight triples (w_trk, w_load, w_chatter), each >= 0.05:
-  ISMC-BL   mean rank  1.51  best  1.10  worst  2.33  ranked #1 in 100.0 % of weightings
-  TSMC-BL   mean rank  2.36  best  1.87  worst  3.38  ranked #1 in   0.0 % of weightings
-  FOSMC-BL  mean rank  2.68  best  2.39  worst  3.29  ranked #1 in   0.0 % of weightings
-  ASMC-BL   mean rank  5.06  best  4.23  worst  6.29  ranked #1 in   0.0 % of weightings
-  STSMC     mean rank  5.64  best  4.76  worst  6.76  ranked #1 in   0.0 % of weightings
-  ASMC      mean rank  6.76  best  5.93  worst  7.69  ranked #1 in   0.0 % of weightings
-  FOSMC     mean rank  7.26  best  6.07  worst  8.52  ranked #1 in   0.0 % of weightings
-  CSMC-BL   mean rank  7.60  best  5.16  worst  9.54  ranked #1 in   0.0 % of weightings
-  TSMC      mean rank  8.56  best  6.79  worst  9.52  ranked #1 in   0.0 % of weightings
-  ISMC      mean rank  8.66  best  7.05  worst  9.55  ranked #1 in   0.0 % of weightings
-  CSMC      mean rank  9.92  best  9.47  worst 10.09  ranked #1 in   0.0 % of weightings
+Weight sensitivity over 171 weight triples (w_trk, w_load, w_chatter), each >= 0.05:
+  ISMC-BL   mean rank  1.52  best  1.10  worst  2.43  ranked #1 in 100.0 % of weightings
+  TSMC-BL   mean rank  2.37  best  1.87  worst  3.50  ranked #1 in   0.0 % of weightings
+  FOSMC-BL  mean rank  2.68  best  2.39  worst  3.49  ranked #1 in   0.0 % of weightings
+  ASMC-BL   mean rank  5.06  best  4.23  worst  6.33  ranked #1 in   0.0 % of weightings
+  STSMC     mean rank  5.66  best  4.76  worst  6.87  ranked #1 in   0.0 % of weightings
+  ASMC      mean rank  6.75  best  5.90  worst  7.69  ranked #1 in   0.0 % of weightings
+  FOSMC     mean rank  7.24  best  5.98  worst  8.52  ranked #1 in   0.0 % of weightings
+  CSMC-BL   mean rank  7.60  best  5.16  worst  9.63  ranked #1 in   0.0 % of weightings
+  TSMC      mean rank  8.54  best  6.62  worst  9.52  ranked #1 in   0.0 % of weightings
+  ISMC      mean rank  8.66  best  6.92  worst  9.55  ranked #1 in   0.0 % of weightings
+  CSMC      mean rank  9.92  best  9.41  worst 10.09  ranked #1 in   0.0 % of weightings

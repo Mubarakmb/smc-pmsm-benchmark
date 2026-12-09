@@ -1,0 +1,24 @@
+
+=== weighting tracking (0.8, 0.1, 0.1) ===
+  re-tuned: TSMC-BL 1.45 (med 0.272), ISMC-BL 1.55 (med 0.277), FOSMC-BL 3.27 (med 0.464), STSMC 3.72 (med 1.340)
+  main-study gains: ISMC-BL 1.55 (med 0.303), FOSMC-BL 2.27 (med 0.380), TSMC-BL 2.35 (med 0.306), STSMC 3.83 (med 1.422)
+  ISMC-BL   train J seeds ['0.1189', '0.1189', '0.1189']  MC median re-tuned 0.277 vs main 0.303
+  TSMC-BL   train J seeds ['0.1197', '0.1198', '0.1198']  MC median re-tuned 0.272 vs main 0.306
+  FOSMC-BL  train J seeds ['0.1376', '0.1377', '0.1379']  MC median re-tuned 0.464 vs main 0.380
+  STSMC     train J seeds ['0.8260', '0.8263', '0.8267']  MC median re-tuned 1.340 vs main 1.422
+
+=== weighting load (0.1, 0.8, 0.1) ===
+  re-tuned: ISMC-BL 1.25 (med 0.107), TSMC-BL 1.99 (med 0.111), FOSMC-BL 2.97 (med 0.234), STSMC 3.79 (med 1.116)
+  main-study gains: ISMC-BL 1.30 (med 0.178), TSMC-BL 1.94 (med 0.185), FOSMC-BL 2.78 (med 0.317), STSMC 3.98 (med 1.164)
+  ISMC-BL   train J seeds ['0.0431', '0.0431', '0.0432']  MC median re-tuned 0.107 vs main 0.178
+  TSMC-BL   train J seeds ['0.0449', '0.0449', '0.0450']  MC median re-tuned 0.111 vs main 0.185
+  FOSMC-BL  train J seeds ['0.1032', '0.1036', '0.1038']  MC median re-tuned 0.234 vs main 0.317
+  STSMC     train J seeds ['0.8033', '0.8054', '0.8068']  MC median re-tuned 1.116 vs main 1.164
+
+=== weighting smoothness (0.1, 0.1, 0.8) ===
+  re-tuned: ISMC-BL 1.60 (med 0.346), FOSMC-BL 2.20 (med 0.305), TSMC-BL 2.77 (med 0.394), STSMC 3.42 (med 0.794)
+  main-study gains: ISMC-BL 1.13 (med 0.213), TSMC-BL 1.97 (med 0.224), FOSMC-BL 2.93 (med 0.341), STSMC 3.98 (med 0.789)
+  ISMC-BL   train J seeds ['0.0589', '0.0589', '0.0589']  MC median re-tuned 0.346 vs main 0.213
+  TSMC-BL   train J seeds ['0.0646', '0.0647', '0.0647']  MC median re-tuned 0.394 vs main 0.224
+  FOSMC-BL  train J seeds ['0.1108', '0.1112', '0.1116']  MC median re-tuned 0.305 vs main 0.341
+  STSMC     train J seeds ['0.6987', '0.7065', '0.7148']  MC median re-tuned 0.794 vs main 0.789
