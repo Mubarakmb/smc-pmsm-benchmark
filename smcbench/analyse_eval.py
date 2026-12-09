@@ -72,7 +72,7 @@ plt.tight_layout(); plt.savefig(f'{FIGS}/diag_mc_{PROT}' + os.environ.get('TAG',
 if 'TV_both' in R[order[0]]['mc'][0]:
     from smcbench.tune import M
     N3 = 2 * M['I_rated_pk'] / 1e-3
-    grid = [(a, b, 1 - a - b) for a in np.linspace(0.05, 0.9, 18) for b in np.linspace(0.05, 0.9, 18) if 1 - a - b >= 0.05]
+    grid = [(i / 20, j / 20, (20 - i - j) / 20) for i in range(1, 19) for j in range(1, 19) if i + j <= 19]   # 171 triples, step 0.05, each >= 0.05
     top = {n: 0 for n in order}
     rk = {n: [] for n in order}
     for a, b, c in grid:
