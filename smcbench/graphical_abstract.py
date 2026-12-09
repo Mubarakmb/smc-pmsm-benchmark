@@ -12,7 +12,7 @@ J = np.array([[r['J'] for r in ev[n]['mc']] for n in ORDER]); rk = np.mean(stats
 fig = plt.figure(figsize=(10, 4))
 ax = fig.add_axes([0.01, 0, 0.58, 1]); ax.set_xlim(0, 10); ax.set_ylim(0, 4); ax.axis('off')
 boxes = [(0.2, 'Plant & drive', 'Siemens 1FK7063 SPMSM\n(data sheet), PI current\nloops, $V_{dc}/\\sqrt{3}$ and\n$I_{\\max}$ limits, delay,\n20-bit encoder, $T_s$=100 µs'),
-         (3.5, 'Six SMC laws', 'CSMC · ISMC · TSMC\nASMC · FOSMC · STSMC\nsgn and boundary layer\nno load in control law\nLyapunov gain bounds'),
+         (3.5, 'Six SMC laws', 'CSMC · ISMC · TSMC\nASMC · FOSMC · STSMC\n11 configurations:\nsgn or boundary layer,\nSTSMC continuous\nno load in control law\nLyapunov gain bounds'),
          (6.8, 'Fair evaluation', 'identical DE tuning\n(1920 evals, 3 seeds)\n7 unseen scenarios\n200-run Monte Carlo\nFriedman test')]
 for x, title, body in boxes:
     ax.add_patch(FancyBboxPatch((x, 0.9), 3.0, 2.3, boxstyle='round,pad=0.05,rounding_size=0.15', fc='#eef3f8', ec='#1F4E79', lw=1))
